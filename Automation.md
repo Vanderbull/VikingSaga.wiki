@@ -1,0 +1,2 @@
+# Usage of automation in the project
+Automation should be used where it makes sense and where we are wasting time on repetative tasks for example, so if the time to create some sort of automation tasks to much time then it should not be done.
