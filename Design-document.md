@@ -1,6 +1,3 @@
-<h1 align="center"> Viking saga </h1>
-<h2 align="center"> Design document 2023 </h1>
-
 Godot implement font
 Viking fonts are to unreadable so we are keeping the godot default font for now
 https://docs.godotengine.org/en/latest/tutorials/ui/gui_using_fonts.html
