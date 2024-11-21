@@ -78,6 +78,33 @@ Many rune stones were erected for Viking warriors. A rune stone from Aarhus is a
 * A specific year is reached
 * unifiying sweden under your rule.
 
+# Gameover state
+
+# What may cause a gameover state?
+
+* The main character dies in battle
+
+* The players village is sacked by the NPC
+
+#Render this to the screen
+The second key belief of Norsemen is that the time of one's death is determined by fate and is chosen by the Norns at the time of one's birth. Therefore, nothing one did could change the moment of one's death. However, what one did up until that moment was strictly one's own doing. Therefore, one ought to make the very best of every moment of life, because the worst that could happen would be death, and the best that could happen would be fame and an enhancement to one's reputation. Since one couldn't effect the time of one's own death, which was predestined anyway, there was nothing to lose and everything to gain by being bold and adventurous.
+
+* Reset data
+
+* Reset the starting location of the actor.
+
+* Reset the actors hp.
+
+* Reset the enemies counter.
+
+* Reset spawned enemies in the raid map.
+
+* Reset rotation of the actor.
+
+* Return to the main menu
+
+* Reset the fog of war
+
 # What makes this more fun and replayable?
 Different paths to reach the end game quest
 he NPC villages are randomly placed on the worldmap
@@ -126,29 +153,8 @@ Read more about how the [Vikings also used runes for magic](https://en.natmus.dk
 
 
 
-Gameover state
-What may cause a gameover state?
 
-The main character dies in battle
 
-The players village is sacked by the NPC
-Render this to the screen
-The second key belief of Norsemen is that the time of one's death is determined by fate and is chosen by the Norns at the time of one's birth. Therefore, nothing one did could change the moment of one's death. However, what one did up until that moment was strictly one's own doing. Therefore, one ought to make the very best of every moment of life, because the worst that could happen would be death, and the best that could happen would be fame and an enhancement to one's reputation. Since one couldn't effect the time of one's own death, which was predestined anyway, there was nothing to lose and everything to gain by being bold and adventurous.
-Reset data
-
-Reset the starting location of the actor.
-
-Reset the actors hp.
-
-Reset the enemies counter.
-
-Reset spawned enemies in the raid map.
-
-Reset rotation of the actor.
-
-Return to the main menu
-
-Reset the fog of war
 Professions( Classes )
 Viking
 Marauder
