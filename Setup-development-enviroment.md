@@ -1,0 +1,1 @@
+How to setup the development enviroment to be able to work on the project.
