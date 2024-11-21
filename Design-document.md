@@ -49,7 +49,7 @@ increases on the worldmap with 1 for every movement made and to recover it you a
 * Scaled armour
 * Plated armour
 * Rune magic
-* Skills groups
+# Skills groups
 * Weapon
 * Armour
 * Magic
