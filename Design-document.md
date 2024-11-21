@@ -24,51 +24,41 @@ the feature should impact worldmap movement and army status aswell as playstate 
 
 ![image](https://github.com/user-attachments/assets/1a55028e-faa0-4ce7-8009-7851315740f6)
 
+# Current implementation:
+increases on the worldmap with 1 for every movement made and to recover it you are able to use a button for forage that recovers a random number of thirst and hunger points.
+
+# Skills
+* Fitness
+* Lore
+* Persuasion
+* Taming
+* Quickhand
+* Stealth
+* Awareness
+* Short blade
+* Long blade
+* Bow
+* Bludgeon
+* Short axe
+* Long axe
+* Poleblade
+* Pole
+* Shield
+* Leather armour
+* Chained armour
+* Scaled armour
+* Plated armour
+* Rune magic
+* Skills groups
+* Weapon
+* Armour
+* Magic
+* Misc
+
 --
 # Unformatted text pasted from docx file
 
-Currency
-Gold
-Healing
-Characters without a major wound naturally heal 1 hit point per day.
-Characters heal up to 3 HP each week
-Raiding party recovery
-Raiding party should be able to recover some of the soldiers lost in battle, maybe in the form of soldiers flagged as wounded and the at intervals the soldiers either recover or die.
-Hunger / Thirst
-Hunger and thirst is something that should increase from 0 to a maximum of 1500.
-Increase at a rate of 100 per hour of ingame time
-Threshold 1200 should give some kind of penalty
-the feature should impact worldmap movement and army status aswell as playstate stats when fighting.
 
-Current implementation:
-increases on the worldmap with 1 for every movement made and to recover it you are able to use a button for forage that recovers a random number of thirst and hunger points.
-Skills
-Fitness
-Lore
-Persuasion
-Taming
-Quickhand
-Stealth
-Awareness
-Short blade
-Long blade
-Bow
-Bludgeon
-Short axe
-Long axe
-Poleblade
-Pole
-Shield
-Leather armour
-Chained armour
-Scaled armour
-Plated armour
-Rune magic
-Skills groups
-Weapon
-Armour
-Magic
-Misc
 SFX and Music
 The sound effects and music should have a viking era feeling to them.
 Runestones
