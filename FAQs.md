@@ -1,3 +1,3 @@
-#Frequenty asked questions
+# Frequently asked questions
 
 Coming soon...
