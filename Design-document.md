@@ -62,7 +62,6 @@ The Glavendrup stone. It was raised by Ragnhild and her sons.
 
 ![image](https://github.com/user-attachments/assets/27c84a36-6485-47f1-9c6a-5ec9f7d8d8b0)
 
-
 # Rune stones in Scandinavia
 Rune stones are by and large only found in Scandinavia. Around 250 rune stones are known from Viking Age Denmark. Most of the Scandinavian examples are from Sweden, where there are over 3000 inscriptions.
 The tradition apparently only became widespread in Denmark after Harald Bluetooth erected the large Jelling Stone for his father, Gorm the Old, and his mother, Thyra, around 970. Most of the rune stones in Denmark were raised in the period c. 975-1025.
@@ -72,6 +71,19 @@ The Rimsø stone. Raised by Thorir in memory of his mother.
 The tradition of erecting rune stones was typically associated with the rich and powerful families of the Viking Age, but was not their exclusive preserve. For example, the Hørning stone, found close to Aarhus, displays an inscription stating that it was erected by an emancipated slave.
 Stones that were raised by rich women, often commemorated their husbands. Ragnhild was one such woman. Along with her sons, she erected the rune stone at Glavendrup on Funen. Ragnhildr placed this stone in memory of Alli the Pale, priest of the sanctuary, honourable þegn of the retinue. Alli's sons made this monument in memory of their father, and his wife in memory of her husband. And Sóti carved these runes in memory of his lord…
 Many rune stones were erected for Viking warriors. A rune stone from Aarhus is a good example of this. Gunnulfr and Eygautr/Auðgautr and Áslakr and Hrólfr raised this stone in memory of Fúl, their partner, who died when kings fought. The stone was raised as a monument to a comrade-in-arms. The rune stone also displays a depiction of an enormous mask, which may have been added to provide protection against evil spirits.
+
+# Game won state
+* The player finishes a end game quest
+* The player have sacked all the NPC villages
+* A specific year is reached
+* unifiying sweden under your rule.
+
+# What makes this more fun and replayable?
+Different paths to reach the end game quest
+he NPC villages are randomly placed on the worldmap
+There is some kind of highscore data that you can beat at a replay.
+Random starting location
+Different play styles playing as the different classes.
 
 --
 # Unformatted text pasted from docx file
@@ -111,17 +123,7 @@ Read more about how the [Vikings also used runes for magic](https://en.natmus.dk
 
 
 
-Game won state
-The player finishes a end game quest
-The player have sacked all the NPC villages
-A specific year is reached
-unifiying sweden under your rule.
-What makes this more fun and replayable?
-Different paths to reach the end game quest
-The NPC villages are randomly placed on the worldmap
-There is some kind of highscore data that you can beat at a replay.
-Random starting location
-Different play styles playing as the different classes.
+
 
 
 Gameover state
