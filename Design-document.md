@@ -112,6 +112,31 @@ There is some kind of highscore data that you can beat at a replay.
 Random starting location
 Different play styles playing as the different classes.
 
+# Version goals
+## Version 0.1
+* Settlement
+
+## Version 0.2
+* Settlement
+* Items
+* Sword
+* Shield
+* Clothing
+* Armor
+* Inventory
+* Drag and drop between inventory and body slots
+* Package
+* Package and working release for linux and windows and publish
+* Army
+* Army size shown in the world view
+## Version 0.3
+## Version 0.4
+## Version 0.5
+## Version 0.6
+## Version 0.7
+## Version 0.8
+## Version 0.9
+## Version 1.0
 --
 # Unformatted text pasted from docx file
 
@@ -342,30 +367,6 @@ This is more of a subscene for the main menu in the game and might be split into
 - Save / Load data to file
 - Exit back to main menu
 
-Version goals
-               Version 0.1
-Settlement
-               Version 0.2
-Settlement
-Items
-Sword
-Shield
-Clothing
-Armor
-Inventory
-Drag and drop between inventory and body slots
-Package
-Package and working release for linux and windows and publish
-Army
-Army size shown in the world view
-               Version 0.3
-               Version 0.4
-               Version 0.5
-               Version 0.6
-               Version 0.7
-               Version 0.8
-               Version 0.9
-               Version 1.0
 Diplomacy
 There might be some kind of feature in the game for diplomacy between different factions
 Multiplayer
