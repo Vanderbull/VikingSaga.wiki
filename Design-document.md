@@ -454,3 +454,22 @@ In the end, Ragnar must make a choice that will determine not only his own fate 
 Target audience: This story would appeal to fans of historical fiction, action-adventure stories, and epic tales of heroism. It could be marketed towards both young adult and adult audiences. Themes: Revenge, honor, sacrifice, redemption
 
 https://www.graybeardgames.com/download/diablo_pitch.pd
+
+---
+
+# Pictures uploaded
+![image](https://github.com/user-attachments/assets/ab91c0f8-d51d-443a-87e9-ffa8800e4f3a)
+![image](https://github.com/user-attachments/assets/d6e96815-fe36-4206-8d72-408603b01977)
+![image](https://github.com/user-attachments/assets/18f2bcee-bded-481f-b757-ea2099f16c0b)
+![image](https://github.com/user-attachments/assets/c40f2d51-9704-444d-b8b0-13cd2473061a)
+![image](https://github.com/user-attachments/assets/132819d6-a0fe-4ed0-8076-1ba27bff2002)
+![image](https://github.com/user-attachments/assets/694033ba-e48d-4a34-ba82-1511f793b199)
+![image](https://github.com/user-attachments/assets/ac0ccb1f-a631-45fd-9798-d34866a925b8)
+![image](https://github.com/user-attachments/assets/2b65bc1b-2b6a-4163-9410-ea12fd4d546e)
+![image](https://github.com/user-attachments/assets/bc410763-5246-479b-abb2-b69e6e189f6d)
+![image](https://github.com/user-attachments/assets/94ec706b-4674-4f53-a159-8c6e61dc635a)
+![image](https://github.com/user-attachments/assets/ca31de84-bc2b-4098-948a-8fd11ceb965b)
+![image](https://github.com/user-attachments/assets/8828ecbc-f22a-416b-8d3a-391042cca538)
+![image](https://github.com/user-attachments/assets/1e70b1ab-1dcb-4581-8377-f605ee4cc7f1)
+
+
