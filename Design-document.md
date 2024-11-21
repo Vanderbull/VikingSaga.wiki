@@ -63,6 +63,9 @@ The rune stones of the Viking period were erected in memory of the dead – most
 The rune stones bring us very close to the Vikings. Their inscriptions feature the names of the people who lived and died at this time. They also provide information about the travels, great achievements and sad fates of these individuals. 
 The Glavendrup stone. It was raised by Ragnhild and her sons.
 
+![image](https://github.com/user-attachments/assets/27c84a36-6485-47f1-9c6a-5ec9f7d8d8b0)
+
+
 # Rune stones in Scandinavia
 Rune stones are by and large only found in Scandinavia. Around 250 rune stones are known from Viking Age Denmark. Most of the Scandinavian examples are from Sweden, where there are over 3000 inscriptions.
 The tradition apparently only became widespread in Denmark after Harald Bluetooth erected the large Jelling Stone for his father, Gorm the Old, and his mother, Thyra, around 970. Most of the rune stones in Denmark were raised in the period c. 975-1025.
