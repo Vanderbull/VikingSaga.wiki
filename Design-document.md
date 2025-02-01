@@ -12,6 +12,7 @@ Placeholder
 
 # Difficulty settings
 Placeholder for difficulty settings in the game
+https://github.com/Vanderbull/VikingSaga/issues/136
 
 # Godot implement font
 Viking fonts are to unreadable so we are keeping the godot default font for now
