@@ -1,8 +1,16 @@
 # Food
 Placeholder for design documentation related to food items in the game
 [Food item issue 212](https://github.com/Vanderbull/VikingSaga/issues/212)
+## meat
+Placeholder
+## berrys
+Placeholder
+## rice
+Placeholder
+## potato
+Placeholder
 
-Godot implement font
+# Godot implement font
 Viking fonts are to unreadable so we are keeping the godot default font for now
 https://docs.godotengine.org/en/latest/tutorials/ui/gui_using_fonts.html
 How to implement the new viking font to the UI in godot 4
