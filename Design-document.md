@@ -1,5 +1,6 @@
 # Food
 Placeholder for design documentation related to food items in the game
+[Food item issue 212](https://github.com/Vanderbull/VikingSaga/issues/212)
 
 Godot implement font
 Viking fonts are to unreadable so we are keeping the godot default font for now
