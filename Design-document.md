@@ -10,6 +10,9 @@ Placeholder
 ## potato
 Placeholder
 
+# Difficulty settings
+Placeholder for difficulty settings in the game
+
 # Godot implement font
 Viking fonts are to unreadable so we are keeping the godot default font for now
 https://docs.godotengine.org/en/latest/tutorials/ui/gui_using_fonts.html
