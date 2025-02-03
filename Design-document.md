@@ -1,3 +1,10 @@
+# Quests
+- collect resources
+- fight a enemy
+- discover a location
+- research something
+- train a skill
+
 # Food
 Placeholder for design documentation related to food items in the game
 [Food item issue 212](https://github.com/Vanderbull/VikingSaga/issues/212)
