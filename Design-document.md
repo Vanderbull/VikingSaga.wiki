@@ -1,5 +1,14 @@
 # Graphics
-Placeholder
+- main character with animation
+- npcs
+- animals
+- world
+- tilesets
+- lighting
+- cutscenes
+- videos
+- menus
+
 
 # Quests
 - collect resources
