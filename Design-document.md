@@ -1,3 +1,6 @@
+# Graphics
+Placeholder
+
 # Quests
 - collect resources
 - fight a enemy
