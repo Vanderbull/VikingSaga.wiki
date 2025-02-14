@@ -1,3 +1,13 @@
+# Player actions
+
+- cutting trees
+- dig
+- collect water
+- hunting
+- cook food
+- craft items
+- cast spells
+
 # Graphics
 - main character with animation
 - npcs
