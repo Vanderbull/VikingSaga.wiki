@@ -19,7 +19,7 @@ New Game
 
     Sometimes leads to a difficulty selection screen or intro cinematic.
 
-Continue
+Resume
 
     Automatically loads the most recent save.
 
