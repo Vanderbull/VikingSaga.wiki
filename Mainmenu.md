@@ -1,0 +1,6 @@
+# Mainmenu
+SAVE
+LOAD
+RESUME
+SETTINGS
+EXIT
