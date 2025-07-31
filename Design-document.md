@@ -47,6 +47,10 @@
     Launch strategies
     Post-launch support and updates
 
+## Chapter 7: SteamManager - Offline
+    
+    Create achievement function similiar to the steammanager
+
 # Chapter 1 - Conceptualizing VikingSaga
 
 Creating a compelling Viking adventure
