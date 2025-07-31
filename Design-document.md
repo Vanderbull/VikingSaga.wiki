@@ -649,3 +649,5 @@ Overall, a cyberpunk Viking village would be a unique and fascinating blend of a
 gemini
 godot 4 game add steam achievement 
 
+# Other game for inspiration
+REMORE : Infested Kingdom
